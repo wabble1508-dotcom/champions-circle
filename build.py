@@ -129,12 +129,18 @@ PAGES["ueber-uns.html"] = ("Über uns", "Wer wir sind: Ziele, Werte und Trainert
 </div>
 <div class="wrap section" id="team" style="padding-top:0">
   <p class="eyebrow">Trainerteam &amp; Vorstand</p><h2>Die Menschen hinter dem Verein</h2>
-  <p class="lead" style="margin-top:.6rem">Unser Team arbeitet ehrenamtlich – mit Erfahrung, Geduld und viel Herz. {TODO("Namen und genaue Funktionen ergänzen.")}</p>
-  <div class="cards">
-    <div class="card person reveal"><img src="assets/img/team-4.jpg" alt="Vorstandsmitglied" loading="lazy"><h3>{TODO("Name")}</h3><p>Vorstand</p></div>
-    <div class="card person reveal"><img src="assets/img/team-1.jpg" alt="Vorstandsmitglied" loading="lazy"><h3>{TODO("Name")}</h3><p>Vorstand</p></div>
-    <div class="card person reveal"><img src="assets/img/team-3.jpg" alt="Trainer auf dem Platz" loading="lazy"><h3>{TODO("Name")}</h3><p>Trainer</p></div>
-    <div class="card person reveal"><img src="assets/img/team-2.jpg" alt="Trainer am Trainingsparcours" loading="lazy"><h3>{TODO("Name")}</h3><p>Trainer</p></div>
+  <p class="lead" style="margin-top:.6rem">Unser Team arbeitet ehrenamtlich – mit Erfahrung, Geduld und viel Herz.</p>
+  <h3 style="margin-top:1.8rem">Vorstand</h3>
+  <div class="cards" style="margin-top:1rem">
+    <div class="card person reveal"><img src="assets/img/team-4.jpg" alt="Elvis Bate Tanyi" loading="lazy"><h3>Elvis Bate Tanyi</h3><p>Vorstandsvorsitzender</p></div>
+    <div class="card person reveal"><div class="nophoto"><img src="assets/img/logo-mark.png" alt=""></div><h3>Ibrahima Diallo</h3><p>Stellvertretender Vorsitzender</p></div>
+    <div class="card person reveal"><div class="nophoto"><img src="assets/img/logo-mark.png" alt=""></div><h3>Thomas Harrison</h3><p>Schatzmeister</p></div>
+    <div class="card person reveal"><div class="nophoto"><img src="assets/img/logo-mark.png" alt=""></div><h3>Nicole Asare</h3><p>Schriftführerin</p></div>
+  </div>
+  <h3 style="margin-top:2.2rem">Trainerteam</h3>
+  <div class="cards" style="margin-top:1rem">
+    <div class="card person reveal"><img src="assets/img/team-3.jpg" alt="Trainer" loading="lazy"><h3>Trainer</h3><p>Athletik &amp; Fußball</p></div>
+    <div class="card person reveal"><img src="assets/img/team-2.jpg" alt="Trainer" loading="lazy"><h3>Trainer</h3><p>Koordination &amp; Fußball</p></div>
   </div>
 </div>
 {CTA}''', ("Über uns", "Über uns", "Ein Verein aus Dortmund für Kinder und Jugendliche – mit Sport, Werten und Gemeinschaft."))
@@ -188,7 +194,7 @@ PAGES["galerie.html"] = ("Galerie", "Bilder aus Training und Vereinsleben des Ch
 PAGES["mitmachen.html"] = ("Mitmachen", "Mitglied werden, spenden oder ehrenamtlich helfen beim Champions Circle Club e.V. in Dortmund.", f'''
 <div class="wrap section">
   <div class="cards" style="margin-top:0">
-    <div class="card reveal"><div class="ico">{ICONS["ball"]}</div><h3>Mitglied werden</h3><p>Kinder und Jugendliche trainieren bei uns als Mitglied. Starte mit einem kostenlosen Probetraining. Beitrag: {TODO("€ / Monat")}</p><a href="kontakt.html">Probetraining anfragen →</a></div>
+    <div class="card reveal"><div class="ico">{ICONS["ball"]}</div><h3>Mitglied werden</h3><p>Kinder und Jugendliche trainieren bei uns als Mitglied. Starte mit einem kostenlosen Probetraining. Der Beitrag richtet sich nach dem Beschluss der Mitgliederversammlung.</p><a href="assets/docs/Mitgliedsantrag-Champions-Circle-Club.pdf" download>Mitgliedsantrag (PDF) →</a><a href="assets/docs/Mitgliedsantrag-Champions-Circle-Club.docx" download>Mitgliedsantrag (Word) →</a></div>
     <div class="card reveal"><div class="ico">{ICONS["users"]}</div><h3>Ehrenamt</h3><p>Du möchtest als Trainer:in, Betreuer:in oder im Hintergrund helfen? Wir freuen uns über jede Unterstützung.</p><a href="kontakt.html">Kontakt aufnehmen →</a></div>
     <div class="card reveal"><div class="ico">{ICONS["star"]}</div><h3>Partner &amp; Sponsoren</h3><p>Unternehmen, Schulen und Vereine: Unterstützen Sie Trikots, Material oder Camps und zeigen Sie Engagement in Dortmund.</p><a href="kontakt.html">Partner werden →</a></div>
   </div>
@@ -206,7 +212,7 @@ PAGES["kontakt.html"] = ("Kontakt", "Kontakt zum Champions Circle Club e.V. in D
 <div class="wrap section grid-2" style="align-items:start">
   <div class="stack reveal"><h2>Schreib uns</h2>
     <p>Fragen zum Training, Probetraining oder zur Mitgliedschaft? Wir melden uns schnell zurück.</p>
-    <div class="info stack" style="gap:.3rem"><b>{NAME}</b><span>z.&nbsp;Hd. Elvis Tanyi<br>Ziethenstr. 3<br>46149 Oberhausen</span><span>E-Mail: <a href="mailto:{MAIL}">{MAIL}</a></span><span>Telefon: {TODO("…")}</span><span>Instagram: {TODO("@…")}</span></div></div>
+    <div class="info stack" style="gap:.3rem"><b>{NAME}</b><span>z.&nbsp;Hd. Elvis Bate Tanyi<br>Brunnenstraße 21<br>44145 Dortmund</span><span>E-Mail: <a href="mailto:{MAIL}">{MAIL}</a></span><span>Telefon: {TODO("…")}</span><span>Instagram: {TODO("@…")}</span></div></div>
   <form class="contact reveal" data-mail="{MAIL}">
     <label>Name<input name="name" required autocomplete="name"></label>
     <label>E-Mail<input name="email" type="email" required autocomplete="email"></label>
@@ -220,11 +226,11 @@ PAGES["kontakt.html"] = ("Kontakt", "Kontakt zum Champions Circle Club e.V. in D
 PAGES["impressum.html"] = ("Impressum", "Impressum des Champions Circle Club e.V.", f'''
 <div class="wrap section"><div class="prose">
   <h2>Angaben gemäß § 5 DDG</h2>
-  <p>{NAME}<br>Ziethenstr. 3<br>46149 Oberhausen</p>
-  <p>Vertreten durch den Vorstand: Elvis Tanyi {TODO("(Funktion, ggf. weitere vertretungsberechtigte Mitglieder)")}</p>
+  <p>{NAME}<br>Brunnenstraße 21<br>44145 Dortmund</p>
+  <p>Vertreten durch den Vorstand: Elvis Bate Tanyi (Vorstandsvorsitzender), Ibrahima Diallo (stellv. Vorsitzender)</p>
   <p>Registergericht: {TODO("Amtsgericht …")}<br>Registernummer: {TODO("VR …")}</p>
   <h2>Kontakt</h2><p>E-Mail: {MAIL}<br>Telefon: {TODO("…")}</p>
-  <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Elvis Tanyi, Ziethenstr. 3, 46149 Oberhausen</p>
+  <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Elvis Bate Tanyi, Brunnenstraße 21, 44145 Dortmund</p>
   <h2>Haftung für Inhalte und Links</h2><p>Wir erstellen die Inhalte dieser Seiten mit Sorgfalt, übernehmen aber keine Gewähr für Richtigkeit und Vollständigkeit. Für Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
   <h2>Bildrechte</h2><p>Alle Fotos: {NAME}. Veröffentlichung mit Einverständnis der abgebildeten Personen bzw. ihrer Erziehungsberechtigten.</p>
 </div></div>''', ("Rechtliches", "Impressum", ""))
@@ -232,7 +238,7 @@ PAGES["impressum.html"] = ("Impressum", "Impressum des Champions Circle Club e.V
 PAGES["datenschutz.html"] = ("Datenschutz", "Datenschutzerklärung des Champions Circle Club e.V.", f'''
 <div class="wrap section"><div class="prose">
   <p class="note">{TODO("Vorlage – vor Veröffentlichung prüfen lassen (z. B. mit einem Datenschutz-Generator).")}</p>
-  <h2>1. Verantwortlicher</h2><p>{NAME}, Ziethenstr. 3, 46149 Oberhausen, E-Mail: {MAIL}</p>
+  <h2>1. Verantwortlicher</h2><p>{NAME}, Brunnenstraße 21, 44145 Dortmund, E-Mail: {MAIL}</p>
   <h2>2. Hosting und Server-Logs</h2><p>Beim Aufruf dieser Website verarbeitet der Hosting-Anbieter technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
   <h2>3. Schriftarten</h2><p>Diese Seite lädt Schriftarten von Google Fonts. Dabei wird Ihre IP-Adresse an Google übertragen. {TODO("Empfehlung: Schriften lokal einbinden.")}</p>
   <h2>4. Kontakt per E-Mail</h2><p>Wenn Sie uns schreiben, verarbeiten wir Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b bzw. f DSGVO) und löschen sie, sobald sie nicht mehr benötigt werden.</p>
